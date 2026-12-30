@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://dushmilan.github.io/pendulum-sonification/assets/hero-strip.svg">
-  <img src="https://dushmilan.github.io/pendulum-sonification/assets/hero-strip-light.svg" width="1200" alt="Four panels in one thin strip: a pendulum, its oscillation, a 256× resampling with an FFT, and a piano roll">
-</picture>
-
 ## Dushmilan Jeyanathan
 
 Computer Science undergraduate at the University of Peradeniya, Sri Lanka, working toward direct PhD admission in **audio reasoning and large audio-language models (LALMs)**.
@@ -11,8 +6,6 @@ Computer Science undergraduate at the University of Peradeniya, Sri Lanka, worki
 
 Researcher at **[MARC](https://marc.ics.pdn.ac.lk/)** — the MultiDisciplinary AI Research Centre, University of Peradeniya.
 
-▶ **[Watch and hear a pendulum become music](https://dushmilan.github.io/pendulum-sonification/)** — an ideal pendulum, sampled and resampled **256×** into the audible range, with the mathematics and its limits written down rather than glossed over.
-
 ---
 
 ### Selected work
@@ -20,7 +13,6 @@ Researcher at **[MARC](https://marc.ics.pdn.ac.lk/)** — the MultiDisciplinary 
 | Project | Focus | Description |
 |---|---|---|
 | **[Paper2Lab](https://github.com/Dushmilan/Paper2Lab)** | Research tooling | Turns a research question into a reproducible experiment plan, with evidence attached to every claim. Designed for early-stage researchers; Go, Python and Next.js. |
-| **[pendulum-sonification](https://github.com/Dushmilan/pendulum-sonification)** | Audio & signal processing | An ideal pendulum resampled **256×** into the audible range and played back as music. Physics → sampling → FFT → pitch, live in the browser. Zero dependencies, 90 tests. |
 | **[libminerva](https://github.com/Dushmilan/libminerva)** | Secure ML inference | MINERVA — a minimal inference engine for robust, verifiable and authenticated machine learning: encrypted, integrity-verified neural-network inference down to an ATmega328P. |
 | **[CodeCoach-AI](https://github.com/Dushmilan/CodeCoach-AI)** | Education platform | AI-powered coding practice platform used by ~400 CS students at the University of Peradeniya: DSA practice, language curricula and real-time coaching. Next.js, FastAPI, local-first PostgreSQL. |
 | **[veyra-builder](https://github.com/Dushmilan/veyra-builder)** | Agentic software generation | An application builder that takes a business brief through discovery, planning, implementation, verification and preview. Next.js, TypeScript, PostgreSQL and Redis. |
